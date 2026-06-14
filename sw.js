@@ -1,4 +1,4 @@
-const CACHE = 'flij-v2';
+const CACHE = 'flij-v3';
 const SHELL = ['/flij/', '/flij/manifest.json', '/flij/icon-192.png', '/flij/icon-512.png', '/flij/apple-touch-icon.png'];
 
 self.addEventListener('install', e => {

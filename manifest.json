@@ -2,7 +2,7 @@
   "name": "Flij – Das Fliegenklatschen-Duell",
   "short_name": "Flij",
   "start_url": "/flij/",
-  "display": "standalone",
+  "display": "fullscreen",
   "background_color": "#1a1a2e",
   "theme_color": "#1a1a2e",
   "icons": [
